@@ -1,0 +1,49 @@
+:root {
+  --pastel-pink: #fbe4ec;
+  --pastel-rose: #f7c6d4;
+  --pastel-peach: #ffd9c2;
+  --pastel-lavender: #e8defb;
+  --pastel-mint: #d6f0e3;
+  --pastel-cream: #fff7f1;
+  --brand: #c97b8a;
+  --brand-dark: #a25966;
+  --ink: #3a2b32;
+}
+[data-bs-theme="dark"] {
+  --pastel-cream: #1d1518;
+  --ink: #f5e8ec;
+}
+
+html, body, #app { min-height: 100%; }
+#app { display: flex; flex-direction: column; min-height: 100vh; background: var(--pastel-cream); color: var(--ink); }
+
+.btn-brand { background: var(--brand); color: #fff; border: none; }
+.btn-brand:hover { background: var(--brand-dark); color: #fff; }
+.text-brand { color: var(--brand) !important; }
+.bg-pastel { background: linear-gradient(135deg, var(--pastel-pink), var(--pastel-lavender)); }
+.bg-pastel-soft { background: var(--pastel-cream); }
+
+.navbar-brand-script { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 700; letter-spacing: .5px; }
+
+.product-card { transition: transform .25s ease, box-shadow .25s ease; border: none; border-radius: 1rem; overflow: hidden; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(201,123,138,.18); }
+.product-img { aspect-ratio: 1/1; object-fit: cover; background: var(--pastel-pink); }
+
+.hero { background: linear-gradient(135deg, var(--pastel-pink) 0%, var(--pastel-peach) 50%, var(--pastel-lavender) 100%); border-radius: 1.5rem; }
+
+.fade-enter-active, .fade-leave-active { transition: opacity .2s ease; }
+.fade-enter-from, .fade-leave-to { opacity: 0; }
+
+.spinner-overlay {
+  position: fixed; inset: 0; background: rgba(255,255,255,.6); display: flex; align-items: center; justify-content: center; z-index: 2000;
+}
+[data-bs-theme="dark"] .spinner-overlay { background: rgba(0,0,0,.5); }
+
+.toast-stack { position: fixed; top: 80px; right: 16px; z-index: 1080; display: flex; flex-direction: column; gap: .5rem; }
+
+.category-chip { cursor: pointer; border-radius: 999px; padding: .35rem .9rem; background: #fff; border: 1px solid #eadfe4; }
+.category-chip.active { background: var(--brand); color: #fff; border-color: var(--brand); }
+
+[data-bs-theme="dark"] .category-chip { background: #2a1f24; border-color: #3a2b32; color: var(--ink); }
+[data-bs-theme="dark"] .product-card { background: #2a1f24; color: var(--ink); }
+[data-bs-theme="dark"] .card { background: #2a1f24; color: var(--ink); }
