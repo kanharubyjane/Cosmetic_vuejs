@@ -75,7 +75,7 @@ const pickCategory = (c) => {
         :key="c.name"
         class="category-chip small"
         :class="{ active: category === c.name }"
-        @click="pickCategory(c)"
+        @click="pickCategory(c.name)"
         >{{ c.name }}</span
       >
     </div>
