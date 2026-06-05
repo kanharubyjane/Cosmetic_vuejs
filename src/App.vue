@@ -1,4 +1,3 @@
-~
 <script setup>
 import { onMounted, watch } from "vue";
 import { useUiStore } from "./stores/ui";
